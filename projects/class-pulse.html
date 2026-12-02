@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-en="Pinday · Case study · Elodie Perring">Pinday · Étude de cas · Elodie Perring</title>
+<meta name="description" content="Étude de cas Pinday : une application pour que les étudiants gardent emploi du temps, notes, diapositives et révision au même endroit." data-en-content="Pinday case study: an app that keeps a student's schedule, notes, slides and revision in one place.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/i18n.js"></script>
+</head>
+<!-- The colour of this project: change --p and the whole page follows. -->
+<body data-page="projet-38" style="--p:#E8461F">
+<a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><i aria-hidden="true"></i>Elodie Perring</a>
+    <div class="tools">
+      <button class="theme" id="theme" type="button" aria-label="Changer de thème, clair ou sombre" data-en-aria-label="Switch theme, light or dark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Navigation principale" data-en-aria-label="Main navigation">
+      <ul>
+        <li><a href="../projets.html" data-en="Projects">Projets</a></li>
+        <li><a href="../index.html#apropos" data-en="About">À propos</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="cs-hero" aria-labelledby="h-cs">
+    <div class="wrap">
+      <a class="back" href="../projets.html" data-en="← All projects">← Tous les projets</a>
+      <p class="label" data-en="Case study · Web app">Étude de cas · Application web</p>
+      <h1 id="h-cs">Pinday</h1>
+      <p class="lead" data-en="An app that keeps a student's schedule, notes, slides and revision in one place, with data that stays in their own hands.">Une application pour que les étudiants gardent emploi du temps, notes, diapositives et révision au même endroit, avec des données qui restent chez eux.</p>
+      <div class="btns">
+        <a class="btn fill" href="https://class-pulse-ten.vercel.app/notes" target="_blank" rel="noopener"><span data-en="Open the app">Voir l'application</span><span class="sr-only" data-en=" (new tab)"> (nouvel onglet)</span></a>
+      </div>
+      <div class="cs-meta">
+        <div><span data-en="Role">Rôle</span><b data-en="Product design, design, development">Conception produit, design, développement</b></div>
+        <div><span data-en="Duration">Durée</span><b><span data-en="To complete">À compléter</span> <span class="todo" data-en="to fill in">à remplir</span></b></div>
+        <div><span data-en="Tools">Outils</span><b>JavaScript, Vercel, Google Drive, Stripe</b></div>
+        <div><span data-en="Status">Statut</span><b data-en="Live, in French and English">En ligne, en français et en anglais</b></div>
+      </div>
+      <div class="cs-cover">
+        <img src="../assets/pinday-mockup.png" width="1868" height="502" alt="Maquette de Pinday avec deux écrans de téléphone" data-en-alt="Pinday mockup with two phone screens" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap cs">
+    <nav class="toc" aria-label="Sommaire de l'étude de cas" data-en-aria-label="Case study contents">
+      <a href="#resume" data-en="Summary">En bref</a><a href="#contexte" data-en="Context">Contexte</a><a href="#probleme" data-en="Problem">Problème</a><a href="#recherche" data-en="Research">Recherche</a>
+      <a href="#decisions" data-en="Decisions">Décisions</a><a href="#parcours" data-en="Screens">Parcours</a><a href="#resultats" data-en="Results">Résultats</a><a href="#apprentissages" data-en="Lessons">Apprentissages</a>
+    </nav>
+
+    <article>
+      <section id="resume" aria-labelledby="h-resume">
+        <h2 id="h-resume" data-en="In short">En bref</h2>
+        <div class="summary">
+          <div><span class="label" data-en="The problem">Le problème</span><p class="ink" data-en="Five tools that don't talk to each other, and no overview of attendance or progress.">Cinq outils qui ne se parlent pas, et aucune vue d'ensemble sur sa présence ni sa progression.</p></div>
+          <div><span class="label" data-en="My answer">Ma réponse</span><p class="ink" data-en="A single installable app that keeps data in each student's own Drive.">Une application unique, installable, qui garde les données dans le Drive de chaque étudiant.</p></div>
+          <div><span class="label" data-en="The result">Le résultat</span><p class="ink" data-en="A live product: linked notes, live co-writing, AI revision and an exam plan.">Un produit en ligne : notes liées, écriture à plusieurs, révision par l'IA et plan d'examens.</p></div>
+        </div>
+      </section>
+
+      <section id="contexte" aria-labelledby="h-contexte">
+        <h2 id="h-contexte" data-en="Context">Contexte</h2>
+        <p data-en="Students get a schedule in a calendar file, take notes in another tool, annotate slides as PDFs and revise &ldquo;when they have time&rdquo;. <span class='todo'>to complete: your real context, the duration, what you did alone or in a team</span>">Les étudiants reçoivent un emploi du temps dans un fichier calendrier, prennent leurs notes dans un autre outil, annotent des diapositives en PDF et révisent « quand ils ont le temps ». <span class="todo">à compléter : ton contexte réel, la durée, ce que tu faisais seule ou en équipe</span></p>
+      </section>
+
+      <section id="probleme" aria-labelledby="h-probleme">
+        <h2 id="h-probleme" data-en="The problem">Le problème</h2>
+        <div class="grid2">
+          <div class="decision"><h3 data-en="Scattered">Dispersé</h3><p data-en="Schedule, notes, PDFs and revision live in separate places.">Emploi du temps, notes, PDF et révisions vivent dans des endroits séparés.</p></div>
+          <div class="decision"><h3 data-en="Invisible">Invisible</h3><p data-en="Nobody sees their attendance or progress until it is too late.">Personne ne voit sa présence ni sa progression avant qu'il soit trop tard.</p></div>
+          <div class="decision"><h3 data-en="Alone">Seul</h3><p data-en="Notes are shared as screenshots, and everyone annotates on their own.">Les notes se partagent en captures d'écran, et chacun annote de son côté.</p></div>
+          <div class="decision"><h3 data-en="Private">Confidentiel</h3><p data-en="A student project has no server or budget to host everyone's data.">Un projet étudiant n'a ni serveur ni budget pour héberger les données de tous.</p></div>
+        </div>
+      </section>
+
+      <section id="recherche" aria-labelledby="h-recherche">
+        <h2 id="h-recherche" data-en="Research">Recherche</h2>
+        <p data-en="What students told me, what I observed, or what I lived myself. <span class='todo'>to complete: interviews, quotes, what surprised you</span>">Ce que les étudiants m'ont dit, observé, ou ce que j'ai vécu moi-même. <span class="todo">à compléter : entretiens, citations, ce qui t'a surprise</span></p>
+        <figure><div class="shot-ph" data-en="Add a photo of your research notes or an affinity board here.<br><code>assets/img/class-pulse-recherche.jpg</code>">Ajoute ici une photo de tes notes de recherche ou d'un tableau d'affinités.<br><code>assets/img/class-pulse-recherche.jpg</code></div><figcaption data-en="Caption: describe what the image shows and what it teaches.">Légende : décris ce que montre l'image et ce qu'on y apprend.</figcaption></figure>
+      </section>
+
+      <section id="decisions" aria-labelledby="h-decisions">
+        <h2 id="h-decisions" data-en="Decisions">Décisions</h2>
+        <div class="decision">
+          <h3 data-en="Keep the data with the student">Garder les données chez l'étudiant</h3>
+          <dl><dt data-en="Alternatives">Alternatives</dt><dd data-en="A central database, or local storage only.">Une base de données centralisée, ou un stockage local seulement.</dd>
+              <dt data-en="Choice">Choix</dt><dd data-en="Each person's Google Drive: one folder per course, one file per session, one sheet for the state.">Le Google Drive de chaque personne : un dossier par cours, un fichier par séance, une feuille pour l'état.</dd>
+              <dt data-en="Why">Pourquoi</dt><dd data-en="No data to host or protect on a server, and the student stays the owner of their notes.">Aucune donnée à héberger ni à protéger côté serveur, et l'étudiant reste propriétaire de ses notes.</dd></dl>
+        </div>
+        <div class="decision">
+          <h3 data-en="Write together, live">Écrire à plusieurs, en direct</h3>
+          <dl><dt data-en="Alternatives">Alternatives</dt><dd data-en="Sending files, or merging versions by hand.">Envoyer des fichiers, ou une fusion manuelle des versions.</dd>
+              <dt data-en="Choice">Choix</dt><dd data-en="One shared document per note, with email invitations and role links (read, comment, edit).">Un document partagé par note, avec des invitations par e-mail et des liens à rôles (lecture, commentaire, modification).</dd>
+              <dt data-en="Why">Pourquoi</dt><dd data-en="One up-to-date version, and a clear control of who can do what.">Une seule version à jour, et un contrôle clair de qui peut faire quoi.</dd></dl>
+        </div>
+        <div class="decision">
+          <h3 data-en="Turn notes into active revision">Transformer les notes en révision active</h3>
+          <dl><dt data-en="Alternatives">Alternatives</dt><dd data-en="A simple automatic summary, or nothing at all.">Un simple résumé automatique, ou rien du tout.</dd>
+              <dt data-en="Choice">Choix</dt><dd data-en="Spaced-repetition flashcards, a quiz, and an exam plan slipped into the schedule.">Des cartes mémoire à répétition espacée, un quiz, et un plan d'examens glissé dans l'emploi du temps.</dd>
+              <dt data-en="Why">Pourquoi</dt><dd data-en="Rereading is not enough: testing yourself and coming back at the right time makes things stick.">Relire ne suffit pas : se tester et revenir au bon moment fait retenir.</dd></dl>
+        </div>
+      </section>
+
+      <section id="parcours" aria-labelledby="h-parcours">
+        <h2 id="h-parcours" data-en="Journey and screens">Parcours et écrans</h2>
+        <div class="grid2">
+          <figure><div class="shot-ph" data-en="Schedule and check-in<br><code>assets/img/class-pulse-planning.png</code>">Emploi du temps et pointage<br><code>assets/img/class-pulse-planning.png</code></div><figcaption data-en="The next class on top, check-in in one gesture.">Le prochain cours en haut, un pointage en un geste.</figcaption></figure>
+          <figure><div class="shot-ph" data-en="Notes and slides<br><code>assets/img/class-pulse-notes.png</code>">Notes et diapositives<br><code>assets/img/class-pulse-notes.png</code></div><figcaption data-en="Slides next to their notes, with links between headings.">Les diapositives à côté de leurs notes, avec des liens entre les titres.</figcaption></figure>
+          <figure><div class="shot-ph" data-en="AI mode: cards and quiz<br><code>assets/img/class-pulse-ia.png</code>">Mode IA : cartes et quiz<br><code>assets/img/class-pulse-ia.png</code></div><figcaption data-en="One question at a time, the right answer in colour, and the explanation.">Une question à la fois, la bonne réponse en couleur et l'explication.</figcaption></figure>
+          <figure><div class="shot-ph" data-en="Notes map<br><code>assets/img/class-pulse-carte.png</code>">Carte des notes<br><code>assets/img/class-pulse-carte.png</code></div><figcaption data-en="Folders, notes and links as a network.">Dossiers, notes et liens sous forme de réseau.</figcaption></figure>
+        </div>
+        <p data-en="<span class='todo'>tip</span> Replace these frames with real screenshots, and remember to write the <code>alt</code> attribute of each image."><span class="todo">conseil</span> Remplace ces cadres par de vraies captures, et pense à écrire l'attribut <code>alt</code> de chaque image.</p>
+      </section>
+
+      <section id="resultats" aria-labelledby="h-resultats">
+        <h2 id="h-resultats" data-en="Results">Résultats</h2>
+        <p class="ink" data-en="The app is live, installable on phone and computer, and available in French and English.">L'application est en ligne, installable sur téléphone et ordinateur, et disponible en français et en anglais.</p>
+        <p data-en="Add what you can show here: user feedback, what changed after a test, an honest figure (how many people tried it, for example). <span class='todo'>to complete</span>">Ajoute ici ce que tu peux démontrer : des retours d'utilisateurs, ce qui a changé après un test, un chiffre honnête (nombre de personnes qui l'ont essayée, par exemple). <span class="todo">à compléter</span></p>
+      </section>
+
+      <section id="apprentissages" aria-labelledby="h-appr">
+        <h2 id="h-appr" data-en="What I take from it">Ce que j'en retiens</h2>
+        <p data-en="Platform constraints (size, deployment and metadata limits) dictated several architecture choices. I would test earlier with real people, and write automated tests for critical parts like payment.">Les contraintes de la plateforme (limites de taille, de déploiements, de métadonnées) ont dicté plusieurs choix d'architecture. Je testerais plus tôt avec de vraies personnes, et j'écrirais des tests automatiques pour les parties critiques comme le paiement.</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<div class="wrap next">
+  <a class="back" href="../projets.html" data-en="← Back to all projects">← Revenir à tous les projets</a>
+  <a class="back" href="../projets.html#liste-projets" data-en="Other projects →">Autres projets →</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Elodie Perring</span>
+    <span data-en="Built to be read with a keyboard and a screen reader.">Conçu pour être lu au clavier et avec un lecteur d'écran.</span>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+<script src="../assets/projects.js"></script>
+</body>
+</html>

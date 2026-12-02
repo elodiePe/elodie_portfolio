@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-en="myHouzly · Case study · Elodie Perring">myHouzly · Étude de cas · Elodie Perring</title>
+<meta name="description" content="Étude de cas myHouzly : une application d'argent de poche familial, où les parents gèrent le compte et chaque enfant suit le sien." data-en-content="myHouzly case study: a family pocket-money app where parents manage the account and each child follows their own.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/i18n.js"></script>
+</head>
+<!-- The colour of this project: change --p and the whole page follows. -->
+<body data-page="projet-36" style="--p:#0E8A6D">
+<a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><i aria-hidden="true"></i>Elodie Perring</a>
+    <div class="tools">
+      <button class="theme" id="theme" type="button" aria-label="Changer de thème, clair ou sombre" data-en-aria-label="Switch theme, light or dark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Navigation principale" data-en-aria-label="Main navigation">
+      <ul>
+        <li><a href="../projets.html" data-en="Projects">Projets</a></li>
+        <li><a href="../index.html#apropos" data-en="About">À propos</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="cs-hero" aria-labelledby="h-cs">
+    <div class="wrap">
+      <a class="back" href="../projets.html" data-en="← All projects">← Tous les projets</a>
+      <p class="label" data-en="Case study · Mobile and web app">Étude de cas · Application mobile et web</p>
+      <h1 id="h-cs">myHouzly</h1>
+      <p class="lead" data-en="The family's pocket money in a single app: parents manage everything, each child sees their account, requests and savings.">L'argent de poche de la famille dans une seule application : les parents administrent, chaque enfant voit son compte, ses demandes et ses économies.</p>
+      <div class="cs-meta">
+        <div><span data-en="Role">Rôle</span><b data-en="Product design, design, development">Conception, design, développement</b></div>
+        <div><span data-en="Duration">Durée</span><b><span data-en="To complete">À compléter</span> <span class="todo" data-en="to fill in">à remplir</span></b></div>
+        <div><span data-en="Tools">Outils</span><b>React, TypeScript, Node, Prisma, PostgreSQL</b></div>
+        <div><span data-en="Status">Statut</span><b data-en="Installable app, hosted online">Application installable, hébergée en ligne</b></div>
+      </div>
+      <div class="cs-cover" role="img" aria-label="Maquette de l'application sur téléphone, à remplacer par une capture" data-en-aria-label="Mockup of the app on a phone, to replace with a screenshot"><div class="phone" style="width:min(40%,190px)"><i></i></div></div>
+    </div>
+  </section>
+
+  <div class="wrap cs">
+    <nav class="toc" aria-label="Sommaire de l'étude de cas" data-en-aria-label="Case study contents">
+      <a href="#resume" data-en="Summary">En bref</a><a href="#contexte" data-en="Context">Contexte</a><a href="#probleme" data-en="Problem">Problème</a><a href="#recherche" data-en="Research">Recherche</a>
+      <a href="#decisions" data-en="Decisions">Décisions</a><a href="#parcours" data-en="Screens">Parcours</a><a href="#resultats" data-en="Results">Résultats</a><a href="#apprentissages" data-en="Lessons">Apprentissages</a>
+    </nav>
+
+    <article>
+      <section id="resume" aria-labelledby="h-resume">
+        <h2 id="h-resume" data-en="In short">En bref</h2>
+        <div class="summary">
+          <div><span class="label" data-en="The problem">Le problème</span><p class="ink" data-en="Pocket money is tracked on paper or in memory: people forget, argue, and the child can't see their savings.">L'argent de poche se suit sur papier ou de tête : on oublie, on discute, et l'enfant ne voit pas ses économies.</p></div>
+          <div><span class="label" data-en="My answer">Ma réponse</span><p class="ink" data-en="A main account for parents, a virtual account per child, with history, requests and monthly interest.">Un compte principal pour les parents, un compte virtuel par enfant, avec historique, demandes et intérêts mensuels.</p></div>
+          <div><span class="label" data-en="The result">Le résultat</span><p class="ink" data-en="An installable app used by my family, with notifications and an offline mode.">Une application installable, utilisée par ma famille, avec des notifications et un mode hors ligne.</p></div>
+        </div>
+      </section>
+
+      <section id="contexte" aria-labelledby="h-contexte">
+        <h2 id="h-contexte" data-en="Context">Contexte</h2>
+        <p data-en="The children of the family received pocket money tracked in an external app, with a history that had to be kept. I wanted a tool of our own: simple enough for an eight-year-old, rigorous enough for a parent. <span class='todo'>to complete: what pushed you to do it, the duration</span>">Les enfants de la famille recevaient de l'argent de poche suivi dans une application externe, avec un historique qu'il fallait pouvoir garder. Je voulais un outil à nous : simple pour un enfant de huit ans, assez rigoureux pour un parent. <span class="todo">à compléter : ce qui t'a poussée à le faire, la durée</span></p>
+      </section>
+
+      <section id="probleme" aria-labelledby="h-probleme">
+        <h2 id="h-probleme" data-en="The problem">Le problème</h2>
+        <div class="grid2">
+          <div class="decision"><h3 data-en="Invisible">Invisible</h3><p data-en="The child doesn't know how much they have, nor what they have saved over the months.">L'enfant ne sait pas combien il a, ni ce qu'il a économisé au fil des mois.</p></div>
+          <div class="decision"><h3 data-en="Informal">Informel</h3><p data-en="Requests for money are made out loud: they get lost or contested.">Les demandes d'argent passent à l'oral : elles se perdent ou se contestent.</p></div>
+          <div class="decision"><h3 data-en="Fragile">Fragile</h3><p data-en="A typing mistake must not erase the history, and a four-digit code is easy to guess.">Une erreur de saisie ne doit pas effacer l'historique, et un code à quatre chiffres se devine vite.</p></div>
+          <div class="decision"><h3 data-en="Private">Privé</h3><p data-en="Each child must only see their own account, never their siblings'.">Chaque enfant ne doit voir que son compte, jamais celui de ses frères et sœurs.</p></div>
+        </div>
+      </section>
+
+      <section id="recherche" aria-labelledby="h-recherche">
+        <h2 id="h-recherche" data-en="Research">Recherche</h2>
+        <p data-en="What the children and parents of the family told me or showed me. <span class='todo'>to complete: tests, feedback, what surprised you</span>">Ce que les enfants et les parents de la famille m'ont dit ou montré. <span class="todo">à compléter : essais, retours, ce qui t'a surpris</span></p>
+      </section>
+
+      <section id="decisions" aria-labelledby="h-decisions">
+        <h2 id="h-decisions" data-en="Decisions">Décisions</h2>
+        <div class="decision">
+          <h3 data-en="Never delete, always correct">Ne jamais supprimer, toujours corriger</h3>
+          <dl><dt data-en="Alternatives">Alternatives</dt><dd data-en="Edit or erase a wrong operation.">Modifier ou effacer une opération erronée.</dd>
+              <dt data-en="Choice">Choix</dt><dd data-en="A reverse operation is added, and a transfer between children is corrected on both sides at once.">Une opération inverse est ajoutée, et un virement entre enfants est corrigé des deux côtés d'un coup.</dd>
+              <dt data-en="Why">Pourquoi</dt><dd data-en="The history stays verifiable, like in a real bank, and everyone can understand what happened.">L'historique reste vérifiable, comme dans une vraie banque, et chacun peut comprendre ce qui s'est passé.</dd></dl>
+        </div>
+        <div class="decision">
+          <h3 data-en="An access designed for children">Un accès pensé pour les enfants</h3>
+          <dl><dt data-en="Alternatives">Alternatives</dt><dd data-en="An email address and a password for each child.">Une adresse e-mail et un mot de passe par enfant.</dd>
+              <dt data-en="Choice">Choix</dt><dd data-en="A family code, then &ldquo;Who is signing in?&rdquo;, then a four-digit code, locked for 15 minutes after five failures.">Un code familial, puis « Qui se connecte ? », puis un code à quatre chiffres, bloqué 15 minutes après cinq échecs.</dd>
+              <dt data-en="Why">Pourquoi</dt><dd data-en="A child remembers a code and recognises their name, and the lock protects a short code.">Un enfant retient un code et reconnaît son prénom, et le verrouillage protège un code court.</dd></dl>
+        </div>
+        <div class="decision">
+          <h3 data-en="Requests rather than discussions">Des demandes plutôt que des discussions</h3>
+          <dl><dt data-en="Alternatives">Alternatives</dt><dd data-en="Let parents adjust balances by hand.">Laisser les parents ajuster les soldes à la main.</dd>
+              <dt data-en="Choice">Choix</dt><dd data-en="The child asks for a deposit, a withdrawal or money from a sibling; the person concerned accepts or refuses, and the movement happens automatically.">L'enfant demande un dépôt, un retrait ou de l'argent à un frère ou une sœur ; la personne concernée accepte ou refuse, et le mouvement se fait tout seul.</dd>
+              <dt data-en="Why">Pourquoi</dt><dd data-en="The request is written, so is the answer, and the child learns to say what they need.">La demande est écrite, la réponse aussi, et l'enfant apprend à formuler ce dont il a besoin.</dd></dl>
+        </div>
+        <div class="decision">
+          <h3 data-en="Work even without a network">Fonctionner même sans réseau</h3>
+          <dl><dt data-en="Alternatives">Alternatives</dt><dd data-en="An app that always requires a connection.">Une application qui exige toujours une connexion.</dd>
+              <dt data-en="Choice">Choix</dt><dd data-en="An installable app that keeps the latest balances offline and sends notifications.">Une application installable, qui garde les derniers soldes hors ligne et prévient par notification.</dd>
+              <dt data-en="Why">Pourquoi</dt><dd data-en="You can check your balance anywhere, without waiting for the network.">On consulte son solde n'importe où, sans attendre le réseau.</dd></dl>
+        </div>
+      </section>
+
+      <section id="parcours" aria-labelledby="h-parcours">
+        <h2 id="h-parcours" data-en="Journey and screens">Parcours et écrans</h2>
+        <div class="grid2">
+          <figure><div class="shot-ph" data-en="Choosing who signs in<br><code>assets/img/myhouzly-qui.png</code>">Choisir qui se connecte<br><code>assets/img/myhouzly-qui.png</code></div><figcaption data-en="A name to tap, then a four-digit code.">Un prénom à toucher, puis un code à quatre chiffres.</figcaption></figure>
+          <figure><div class="shot-ph" data-en="The child's dashboard<br><code>assets/img/myhouzly-enfant.png</code>">Tableau de bord de l'enfant<br><code>assets/img/myhouzly-enfant.png</code></div><figcaption data-en="The balance in big type, the latest movements, a button to ask.">Le solde en grand, les derniers mouvements, un bouton pour demander.</figcaption></figure>
+          <figure><div class="shot-ph" data-en="The parents' view<br><code>assets/img/myhouzly-parents.png</code>">Vue des parents<br><code>assets/img/myhouzly-parents.png</code></div><figcaption data-en="Deposit, withdrawal, transfer and requests to handle.">Dépôt, retrait, virement et demandes à traiter.</figcaption></figure>
+          <figure><div class="shot-ph" data-en="Statistics and interest<br><code>assets/img/myhouzly-stats.png</code>">Statistiques et intérêts<br><code>assets/img/myhouzly-stats.png</code></div><figcaption data-en="How the balance evolves and the monthly interest.">L'évolution du solde et les intérêts mensuels.</figcaption></figure>
+        </div>
+        <p data-en="<span class='todo'>tip</span> Replace these frames with real screenshots (without personal data), with an alternative text for each."><span class="todo">conseil</span> Remplace ces cadres par de vraies captures (sans données personnelles), avec un texte alternatif pour chacune.</p>
+      </section>
+
+      <section id="resultats" aria-labelledby="h-resultats">
+        <h2 id="h-resultats" data-en="Results">Résultats</h2>
+        <p class="ink" data-en="The history of three accounts was imported and checked line by line, and the app is deployed with its database.">L'historique de trois comptes a été importé et vérifié ligne par ligne, et l'application est déployée avec sa base de données.</p>
+        <p data-en="Add what you can show: what the children said about it, what changed after a test. <span class='todo'>to complete</span>">Ajoute ce que tu peux montrer : ce que les enfants en ont dit, ce qui a changé après un essai. <span class="todo">à compléter</span></p>
+      </section>
+
+      <section id="apprentissages" aria-labelledby="h-appr">
+        <h2 id="h-appr" data-en="What I take from it">Ce que j'en retiens</h2>
+        <p data-en="A simple rule on the interface often demands a lot of rigour behind it: amounts in cents, atomic operations, an immutable history. I would run tests earlier with the youngest, for whom even reading an amount isn't obvious.">Une règle simple côté interface demande souvent beaucoup de rigueur derrière : montants en centimes, opérations atomiques, historique immuable. Je referais des essais plus tôt avec les plus jeunes, pour qui la lecture même d'un montant n'est pas évidente.</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<div class="wrap next">
+  <a class="back" href="../projets.html" data-en="← Back to all projects">← Revenir à tous les projets</a>
+  <a class="back" href="../projets.html#liste-projets" data-en="Other projects →">Autres projets →</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Elodie Perring</span>
+    <span data-en="Built to be read with a keyboard and a screen reader.">Conçu pour être lu au clavier et avec un lecteur d'écran.</span>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+<script src="../assets/projects.js"></script>
+</body>
+</html>

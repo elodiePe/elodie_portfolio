@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mockup Creator — Device mockups in 3D</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Mockup Creator home">
+          <span class="brand-mark"><img src="favicon.svg" alt="" /></span>
+          <span>Mockup <em>Creator</em></span>
+        </a>
+        <div class="topbar-actions">
+          <span class="saved-status"><span class="status-dot"></span> Processed locally</span>
+          <button class="ghost-button" id="surpriseButton" title="Random angles and background"><span class="msr" aria-hidden="true">shuffle</span> Randomize</button>
+          <button class="ghost-button" id="resetButton">Reset</button>
+          <button class="download-button" id="downloadButton"><span class="msr" aria-hidden="true">download</span> Export PNG</button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="sidebar">
+          <section class="control-section upload-section">
+            <div class="section-heading"><span>01</span><strong>Devices</strong></div>
+            <div class="device-list" id="deviceList"></div>
+            <div class="add-device-row">
+              <button class="add-device-button" id="addPhoneButton"><span class="msr" aria-hidden="true">smartphone</span> Phone</button>
+              <button class="add-device-button" id="addDesktopButton"><span class="msr" aria-hidden="true">laptop_mac</span> Laptop</button>
+              <button class="add-device-button" id="addMonitorButton"><span class="msr" aria-hidden="true">desktop_mac</span> Monitor</button>
+            </div>
+            <label class="dropzone" id="dropzone" for="fileInput">
+              <input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp,image/gif" />
+              <span class="upload-icon msr" aria-hidden="true">upload</span>
+              <span class="drop-title">Drop a screenshot</span>
+              <span class="drop-subtitle">or <u>browse files</u></span>
+              <span class="file-name" id="fileName">PNG, JPG, WebP or GIF · max 20 MB</span>
+            </label>
+            <div class="size-hint" id="sizeHint"></div>
+            <label class="range-row" id="scrollRow" title="Or use the mouse wheel over the device">
+              <span>Scroll <output id="scrollValue">0%</output></span>
+              <input id="scrollRange" type="range" min="0" max="100" value="0" />
+            </label>
+          </section>
+
+          <section class="control-section">
+            <div class="section-heading"><span>02</span><strong>Device type</strong></div>
+            <div class="segmented-control" role="group" aria-label="Device frame">
+              <button class="segment active" data-device="phone">Phone</button>
+              <button class="segment" data-device="desktop">Laptop</button>
+              <button class="segment" data-device="monitor">Monitor</button>
+            </div>
+            <div class="orientation-row" id="orientationRow">
+              <div class="mini-label">Orientation</div>
+              <div class="segmented-control" role="group" aria-label="Orientation">
+                <button class="segment active" data-orient="portrait"><span class="msr" aria-hidden="true">stay_current_portrait</span> Portrait</button>
+                <button class="segment" data-orient="landscape"><span class="msr" aria-hidden="true">stay_current_landscape</span> Landscape</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="control-section">
+            <div class="section-heading"><span>03</span><strong>Background</strong></div>
+            <div class="background-options">
+              <button class="background-option active" data-background="gradient">
+                <span class="swatch gradient-swatch"></span><span>Gradient</span><span class="option-check msr" aria-hidden="true">check</span>
+              </button>
+              <div class="gradient-presets" id="gradientPresets"></div>
+              <button class="background-option" data-background="plain">
+                <span class="swatch plain-swatch"></span><span>Solid color</span><span class="option-check msr" aria-hidden="true">check</span>
+              </button>
+              <button class="background-option" data-background="transparent">
+                <span class="swatch transparent-swatch"></span><span>Transparent</span><span class="option-check msr" aria-hidden="true">check</span>
+              </button>
+              <button class="background-option" data-background="image">
+                <span class="swatch image-swatch msr" aria-hidden="true">image</span><span>Image</span><span class="option-check msr" aria-hidden="true">check</span>
+              </button>
+            </div>
+            <label class="background-upload" id="backgroundUpload" for="backgroundInput">
+              <input id="backgroundInput" type="file" accept="image/png,image/jpeg,image/webp" />
+              <span><span class="msr" aria-hidden="true">add_photo_alternate</span> Choose background image</span>
+              <small id="backgroundFileName">No image selected</small>
+            </label>
+            <div class="color-row" id="colorRow">
+              <label for="backgroundColor">Color</label>
+              <div class="color-input-wrap">
+                <input id="backgroundColor" type="color" value="#f2a187" />
+                <span id="colorValue">#F2A187</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="control-section tuning-section">
+            <div class="section-heading"><span>04</span><strong>3D view</strong></div>
+            <div class="view-presets" role="group" aria-label="3D view presets">
+              <button type="button" data-view="flat"><span class="msr" aria-hidden="true">crop_portrait</span> Flat</button>
+              <button type="button" data-view="left"><span class="msr" aria-hidden="true">rotate_left</span> Left</button>
+              <button type="button" data-view="right"><span class="msr" aria-hidden="true">rotate_right</span> Right</button>
+              <button type="button" data-view="back"><span class="msr" aria-hidden="true">airline_seat_flat</span> Top</button>
+              <button type="button" data-view="hero"><span class="msr" aria-hidden="true">auto_awesome</span> Hero</button>
+            </div>
+            <details class="advanced">
+              <summary>Advanced</summary>
+              <label class="range-row">
+                <span>Depth <output id="depthValue">0</output></span>
+                <input id="depthRange" type="range" min="0" max="100" value="0" />
+              </label>
+              <label class="range-row">
+                <span>Turn <output id="tiltValue">0°</output></span>
+                <input id="tiltRange" type="range" min="-60" max="60" value="0" />
+              </label>
+              <label class="range-row">
+                <span>Tilt <output id="pitchValue">0°</output></span>
+                <input id="pitchRange" type="range" min="-50" max="50" value="0" />
+              </label>
+              <label class="range-row">
+                <span>Perspective <output id="perspValue">50</output></span>
+                <input id="perspRange" type="range" min="0" max="100" value="50" />
+              </label>
+              <label class="range-row">
+                <span>Scale <output id="scaleValue">100%</output></span>
+                <input id="scaleRange" type="range" min="40" max="150" value="100" />
+              </label>
+              <label class="range-row">
+                <span>Rotation <output id="rotationValue">0°</output></span>
+                <input id="rotationRange" type="range" min="-30" max="30" value="0" />
+              </label>
+              <label class="range-row">
+                <span>Horizontal position <output id="positionXValue">0%</output></span>
+                <input id="positionXRange" type="range" min="-60" max="60" value="0" />
+              </label>
+              <label class="range-row">
+                <span>Vertical position <output id="positionYValue">0%</output></span>
+                <input id="positionYRange" type="range" min="-60" max="60" value="0" />
+              </label>
+            </details>
+          </section>
+
+          <section class="control-section status-section">
+            <div class="section-heading"><span>05</span><strong>Status bar</strong>
+              <label class="switch"><input type="checkbox" id="statusToggle" checked /><span></span></label>
+            </div>
+            <details class="advanced" id="statusFields">
+              <summary>Time, battery and color</summary>
+              <label class="range-row time-row">
+                <span>Time</span>
+                <input id="statusTime" type="time" value="09:41" />
+              </label>
+              <label class="range-row">
+                <span>Battery <output id="batteryValue">80%</output></span>
+                <input id="batteryRange" type="range" min="0" max="100" value="80" />
+              </label>
+              <label class="range-row">
+                <span>Notifications <output id="notifValue">on</output></span>
+                <input id="notifRange" type="range" min="0" max="1" value="1" />
+              </label>
+              <div class="bg-row">
+                <label class="check"><input type="checkbox" id="statusBgAuto" checked /> Match screenshot color</label>
+                <input type="color" id="statusBg" value="#111111" aria-label="Status bar background" />
+              </div>
+              <p class="field-note">The screenshot sits below the bar, which keeps its own background. Phones get an iOS-style bar, laptops and big screens a macOS-style menu bar.</p>
+            </details>
+          </section>
+
+          <section class="control-section format-section">
+            <div class="section-heading"><span>06</span><strong>Export size</strong></div>
+            <div class="format-options" role="group" aria-label="Export format">
+              <button class="format-option" data-format="square"><strong>1:1</strong><small>Square</small></button>
+              <button class="format-option active" data-format="portrait"><strong>4:5</strong><small>Portrait</small></button>
+              <button class="format-option" data-format="story"><strong>9:16</strong><small>Story</small></button>
+              <button class="format-option" data-format="landscape"><strong>16:9</strong><small>Landscape</small></button>
+            </div>
+            <div class="mini-label file-label">File</div>
+            <div class="segmented-control" role="group" aria-label="File type">
+              <button class="segment active" data-export="png"><span class="msr" aria-hidden="true">image</span> PNG</button>
+              <button class="segment" data-export="gif"><span class="msr" aria-hidden="true">animation</span> GIF · auto scroll</button>
+            </div>
+            <p class="field-note" id="gifNote" style="display: none">The screens scroll down and back up in a loop. Fixed layers and the status bar stay in place.</p>
+          </section>
+
+          <p class="privacy-note"><span class="msr" aria-hidden="true">lock</span> Images are processed locally and never uploaded.</p>
+          <p class="credit">© 2026 · Made by Elodie Perring</p>
+        </aside>
+        <div class="sidebar-resizer" id="sidebarResizer" role="separator" aria-orientation="vertical" aria-label="Resize settings panel" title="Drag to resize · double-click to reset"></div>
+
+        <section class="preview-area">
+          <div class="preview-toolbar">
+            <div>
+              <span class="preview-label">Preview</span>
+              <span class="preview-size" id="previewSize">1 device · 1200 × 1500 px</span>
+            </div>
+            <button class="icon-button" id="fullscreenButton" title="Open preview fullscreen" aria-label="Open preview fullscreen"><span class="msr" aria-hidden="true">fullscreen</span></button>
+          </div>
+          <div class="canvas-wrap" id="canvasWrap">
+            <canvas class="preview-canvas" id="previewCanvas" aria-label="Mockup preview"></canvas>
+          </div>
+          <div class="preview-footer">
+            <span>Drag a device to reposition it. Drop an image onto a device to replace its screen.</span>
+            <span id="imageDimensions"></span>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

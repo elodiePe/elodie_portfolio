@@ -1,18 +1,246 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-      <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elodie Portfolio</title>
-    <!-- Poppins font (regular 400 and bold 700) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<!doctype html>
+<html lang="fr" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-en="Elodie Perring · UX and UI designer">Elodie Perring · Designer UX et UI</title>
+<meta name="description" content="Portfolio d'Elodie Perring, designer UX et UI : des projets, leur contexte, leurs décisions et leurs résultats." data-en-content="Portfolio of Elodie Perring, UX and UI designer: projects, their context, decisions and results.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@500&display=swap">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="stylesheet" href="assets/style.css?v=20261202c">
+<script src="assets/i18n.js?v=20261202c"></script>
+</head>
+<body data-page="home">
+<a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i aria-hidden="true"></i>Elodie Perring</a>
+    <div class="tools">
+      <button class="theme" id="theme" type="button" aria-label="Changer de thème, clair ou sombre" data-en-aria-label="Switch theme, light or dark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Navigation principale" data-en-aria-label="Main navigation">
+      <ul>
+        <li><a href="#accueil" aria-current="true" data-en="Home">Accueil</a></li>
+        <li><a href="projets.html" data-en="Projects">Projets</a></li>
+        <li><a href="#competences" data-en="Skills">Compétences</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero" id="accueil" aria-labelledby="h-accueil">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="label" data-en="UX and UI designer">Designer UX et UI</p>
+        <h1 id="h-accueil" data-en="I make everyday tools <em>simpler</em> to use.">Je rends les outils du quotidien <em>plus simples</em> à utiliser.</h1>
+        <p class="lead" data-en="I start from how people actually use things, prototype fast and ship what works, all the way to code when needed.">Je pars des usages, je prototype vite et je livre ce qui marche, jusqu'au code quand il le faut.</p>
+        <div class="btns">
+          <a class="btn fill" href="#projets" data-en="See the projects">Voir les projets</a>
+        </div>
+        <p class="facts"><span data-en="<b>Specialities</b> user research, interaction, interfaces"><b>Spécialités</b> recherche utilisateur, interaction, interfaces</span><span data-en="<b>Tools</b> Figma, HTML, CSS, JavaScript"><b>Outils</b> Figma, HTML, CSS, JavaScript</span></p>
+      </div>
+      <div class="hero-demo"><div class="hd-wrap">
+<svg class="hero-draw" viewBox="0 0 300 540" role="img" aria-label="Un prototype Pinday dessiné trait par trait" data-en-aria-label="A Pinday prototype drawn line by line" xmlns="http://www.w3.org/2000/svg">
+<defs><filter id="sh" x="-20%" y="-10%" width="140%" height="130%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".45"/></filter><clipPath id="bt"><rect x="40" y="28" width="220" height="484" rx="34"/></clipPath></defs>
+<path class="gd" pathLength="1" style="--d:0.10s" d="M40 40V520"/>
+<path class="gd" pathLength="1" style="--d:0.20s" d="M260 40V520"/>
+<path class="gd" pathLength="1" style="--d:0.30s" d="M10 100H290"/>
+<path class="gd" pathLength="1" style="--d:0.40s" d="M10 470H290"/>
+<rect class="fl" style="--d:5.20s;fill:#101114" x="40" y="28" width="220" height="484" rx="34" filter="url(#sh)"/>
+<rect class="fl" style="--d:5.60s;fill:#FFFFFF" x="58" y="122" width="184" height="70" rx="14" stroke="#ECE7E4"/>
+<rect class="fl" style="--d:5.80s;fill:#FFFFFF" x="58" y="204" width="184" height="70" rx="14" stroke="#ECE7E4"/>
+<rect class="fl" style="--d:6.00s;fill:#FFFFFF" x="58" y="286" width="184" height="70" rx="14" stroke="#ECE7E4"/>
+<rect class="fl" style="--d:5.60s;fill:#E8461F" x="58" y="122" width="5" height="70" rx="2.5" />
+<rect class="fl" style="--d:5.80s;fill:#2E86C1" x="58" y="204" width="5" height="70" rx="2.5" />
+<rect class="fl" style="--d:6.00s;fill:#1E9E5A" x="58" y="286" width="5" height="70" rx="2.5" />
+<rect class="fl" style="--d:6.20s;fill:#E8461F" x="58" y="380" width="184" height="44" rx="22" />
+<rect class="fl" style="--d:6.10s;fill:#FDE9E2" x="218" y="56" width="28" height="28" rx="14" />
+<rect class="ln" pathLength="1" style="--d:0.50s" x="40" y="28" width="220" height="484" rx="34"/>
+<path class="ln" pathLength="1" style="--d:1.20s" d="M120 44H180"/><rect class="ln" pathLength="1" style="--d:1.3s" x="37" y="110" width="3" height="18" rx="1.5"/><rect class="ln" pathLength="1" style="--d:1.4s" x="37" y="142" width="3" height="34" rx="1.5"/><rect class="ln" pathLength="1" style="--d:1.5s" x="37" y="186" width="3" height="34" rx="1.5"/><rect class="ln" pathLength="1" style="--d:1.6s" x="260" y="150" width="3" height="52" rx="1.5"/>
+<path class="ln ph" pathLength="1" style="--d:1.50s" d="M58 64H110"/>
+<path class="ln ph" pathLength="1" style="--d:1.60s" d="M58 82H150"/>
+<circle class="ln" pathLength="1" style="--d:1.70s" cx="232" cy="70" r="12"/>
+<rect class="ln soft" pathLength="1" style="--d:2.00s" x="58" y="122" width="184" height="70" rx="14"/>
+<path class="ln ph" pathLength="1" style="--d:2.30s" d="M76 146H150"/>
+<path class="ln ph" pathLength="1" style="--d:2.40s" d="M76 166H128"/>
+<circle class="ln ph" pathLength="1" style="--d:2.40s" cx="222" cy="157" r="9"/>
+<rect class="ln soft" pathLength="1" style="--d:2.50s" x="58" y="204" width="184" height="70" rx="14"/>
+<path class="ln ph" pathLength="1" style="--d:2.80s" d="M76 228H150"/>
+<path class="ln ph" pathLength="1" style="--d:2.90s" d="M76 248H128"/>
+<circle class="ln ph" pathLength="1" style="--d:2.90s" cx="222" cy="239" r="9"/>
+<rect class="ln soft" pathLength="1" style="--d:3.00s" x="58" y="286" width="184" height="70" rx="14"/>
+<path class="ln ph" pathLength="1" style="--d:3.30s" d="M76 310H150"/>
+<path class="ln ph" pathLength="1" style="--d:3.40s" d="M76 330H128"/>
+<circle class="ln ph" pathLength="1" style="--d:3.40s" cx="222" cy="321" r="9"/>
+<rect class="ln soft" pathLength="1" style="--d:3.80s" x="58" y="380" width="184" height="44" rx="22"/>
+<path class="ln ph" pathLength="1" style="--d:4.10s" d="M120 402H180"/>
+<circle class="ln ph" pathLength="1" style="--d:4.20s" cx="90" cy="476" r="7"/>
+<circle class="ln ph" pathLength="1" style="--d:4.32s" cx="130" cy="476" r="7"/>
+<circle class="ln ph" pathLength="1" style="--d:4.44s" cx="170" cy="476" r="7"/>
+<circle class="ln ph" pathLength="1" style="--d:4.56s" cx="210" cy="476" r="7"/>
+<path class="dm" pathLength="1" style="--d:4.50s" d="M262 122V192M258 122H266M258 192H266"/>
+<text class="tg" style="--d:4.8s" x="268" y="161">70</text>
+<text class="tx sm" style="--d:6.30s" x="60" y="50" text-anchor="start" data-en="9:41">9:41</text>
+<text class="tx h1" style="--d:6.40s" x="58" y="72" text-anchor="start" data-en="Today">Aujourd'hui</text>
+<text class="tx mu" style="--d:6.50s" x="58" y="90" text-anchor="start" data-en="3 classes, 1 revision">3 cours, 1 révision</text>
+<text class="tx av" style="--d:6.50s" x="232" y="74" text-anchor="middle" data-en="EP">EP</text>
+<text class="tx t" style="--d:6.60s" x="76" y="152" text-anchor="start" data-en="Interaction design">Design d'interaction</text>
+<text class="tx mu" style="--d:6.70s" x="76" y="172" text-anchor="start" data-en="08:30 · Room B12">08:30 · Salle B12</text>
+<circle class="fl" style="--d:6.60s;fill:#E8461F" cx="222" cy="157" r="6"/>
+<text class="tx t" style="--d:6.75s" x="76" y="234" text-anchor="start" data-en="English presentations">Anglais, présentations</text>
+<text class="tx mu" style="--d:6.85s" x="76" y="254" text-anchor="start" data-en="10:15 · Lecture hall 3">10:15 · Amphi 3</text>
+<circle class="fl" style="--d:6.75s;fill:#2E86C1" cx="222" cy="239" r="6"/>
+<text class="tx t" style="--d:6.90s" x="76" y="316" text-anchor="start" data-en="Revise for the exam">Réviser pour l'examen</text>
+<text class="tx mu" style="--d:7.00s" x="76" y="336" text-anchor="start" data-en="14:00 · At home">14:00 · À la maison</text>
+<circle class="fl" style="--d:6.90s;fill:#1E9E5A" cx="222" cy="321" r="6"/>
+<text class="tx btn" style="--d:7.00s" x="150" y="407" text-anchor="middle" data-en="Start revising">Commencer à réviser</text>
+<circle class="fl" style="--d:7.10s;fill:#E8461F" cx="90" cy="470" r="6"/>
+<text class="tx tb" style="--d:7.20s" x="90" y="495" text-anchor="middle" data-en="Day">Jour</text>
+<circle class="fl" style="--d:7.20s;fill:#C9C4C0" cx="130" cy="470" r="6"/>
+<text class="tx tb" style="--d:7.30s" x="130" y="495" text-anchor="middle" data-en="Notes">Notes</text>
+<circle class="fl" style="--d:7.30s;fill:#C9C4C0" cx="170" cy="470" r="6"/>
+<text class="tx tb" style="--d:7.40s" x="170" y="495" text-anchor="middle" data-en="Slides">Cours</text>
+<circle class="fl" style="--d:7.40s;fill:#C9C4C0" cx="210" cy="470" r="6"/>
+<text class="tx tb" style="--d:7.50s" x="210" y="495" text-anchor="middle" data-en="Me">Profil</text>
+</svg>
+<div class="hd-screen" aria-label="Pinday"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="methode" aria-labelledby="h-methode">
+    <div class="wrap">
+      <div class="head"><p class="label" data-en="How I work">Ma façon de travailler</p><h2 id="h-methode" data-en="Understand, simplify, test, ship">Comprendre, simplifier, tester, livrer</h2></div>
+      <div class="method">
+        <div><h3 data-en="Understand">Comprendre</h3><p data-en="Who uses the product, when, and under what constraints. Interviews and observation before screens.">Qui utilise le produit, dans quel moment, avec quelle contrainte. Les entretiens et l'observation avant les écrans.</p></div>
+        <div><h3 data-en="Simplify">Simplifier</h3><p data-en="Remove rather than add. One main action per screen, and words people recognise.">Retirer plutôt qu'ajouter. Une action principale par écran, et un langage que les gens reconnaissent.</p></div>
+        <div><h3 data-en="Test">Tester</h3><p data-en="Clickable prototypes early, short sessions with real people, and fixes before building.">Des prototypes cliquables tôt, des essais courts avec de vraies personnes, et des corrections avant de construire.</p></div>
+        <div><h3 data-en="Ship">Livrer</h3><p data-en="From design to launch: components, accessibility, and the code so the result looks like the mockup.">Du design à la mise en ligne : composants, accessibilité, et le code pour que le résultat ressemble à la maquette.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets" aria-labelledby="h-projets">
+    <div class="wrap">
+      <div class="head"><p class="label" data-en="Selected projects">Projets choisis</p><h2 id="h-projets" data-en="Projects, from problem to result">Des projets, du problème au résultat</h2></div>
+      <div class="work">
+        <article class="proj" style="--p:#E8461F">
+          <div class="shot" aria-hidden="true"><img src="assets/img/pinday-hero.webp" alt="" loading="lazy"></div>
+          <div class="info">
+            <p class="label" data-en="Web app · design and development">Application web · conception et développement</p>
+            <h3><a href="projet.html?id=38">Pinday</a></h3>
+            <p data-en="Schedule, notes, slides and revision in one place for students, with data that stays in their own hands.">Emploi du temps, notes, diapositives et révision au même endroit pour les étudiants, avec des données qui restent chez eux.</p>
+            <div class="tags"><span>UX</span><span>UI</span><span>Front-end</span><span data-en="AI">IA</span></div>
+            <span class="more" aria-hidden="true" data-en="Read the case study →">Lire l'étude de cas →</span>
+          </div>
+        </article>
+        <article class="proj" id="projet-inventaire" style="--p:#8A5A2B">
+          <div class="shot" aria-hidden="true"><img src="assets/img/inventaire-collection.webp" alt="" loading="lazy"></div>
+          <div class="info">
+            <p class="label" data-en="Web app · design and development">Application web · conception et développement</p>
+            <h3><a href="projet.html?id=39">Inventaire</a></h3>
+            <p data-en="The online inventory of a Geneva watchmaker's collection, made for his phone: he finds and sorts his watches, and searches by photo with AI.">L'inventaire en ligne de la collection d'un horloger genevois, pensé pour son téléphone : il retrouve et trie ses montres, et cherche par photo grâce à l'IA.</p>
+            <div class="tags"><span>UX</span><span>UI</span><span>Front-end</span><span data-en="AI">IA</span></div>
+            <span class="more" aria-hidden="true" data-en="Read the case study →">Lire l'étude de cas →</span>
+          </div>
+        </article>
+        <article class="proj" id="projet-2" style="--p:#0E8A6D">
+          <div class="shot" aria-hidden="true"><img src="assets/img/myhouzly-hero.webp" alt="" loading="lazy"></div>
+          <div class="info">
+            <p class="label" data-en="Mobile and web app · design and development">Application mobile et web · conception et développement</p>
+            <h3><a href="projet.html?id=36">myHouzly</a></h3>
+            <p data-en="Family pocket money: parents manage everything, each child follows their own account and requests.">L'argent de poche de la famille : les parents administrent, chaque enfant suit son compte et ses demandes.</p>
+            <div class="tags"><span>UX</span><span>UI</span><span>Front-end</span></div>
+            <span class="more" aria-hidden="true" data-en="Read the case study →">Lire l'étude de cas →</span>
+          </div>
+        </article>
+        <article class="proj" id="projet-these" style="--p:#2F5D8A">
+          <div class="shot" aria-hidden="true"><img src="https://elodiepe.github.io/portfolio-images/jonkoping.jpg" alt="" loading="lazy"></div>
+          <div class="info">
+            <p class="label" data-en="Research · master's thesis">Recherche · mémoire de master</p>
+            <h3><a href="projet.html?id=35" data-en="Password managers vs BEC attacks">Gestionnaires de mots de passe contre attaques BEC</a></h3>
+            <p data-en="Does a small challenge before the password is shown help people spot email attacks? An experiment with 24 participants.">Un petit défi avant d'afficher le mot de passe aide-t-il à repérer les attaques par e-mail ? Une expérience avec 24 participants.</p>
+            <div class="tags"><span>UX</span><span data-en="Research">Recherche</span></div>
+            <span class="more" aria-hidden="true" data-en="Read the case study →">Lire l'étude de cas →</span>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:24px;text-align:center"><a class="btn" href="projets.html" data-en="See all projects">Voir tous les projets</a></p>
+    </div>
+  </section>
+
+  <section id="competences" aria-labelledby="h-comp">
+    <div class="wrap">
+      <div class="head"><p class="label" data-en="Skills">Compétences</p><h2 id="h-comp" data-en="What I can do, and with what">Ce que je sais faire, et avec quoi</h2></div>
+      <div class="cols">
+        <div><h3>UX</h3>
+          <ul class="list">
+            <li><span data-en="Interviews and observation">Entretiens et observation</span> <span data-en="research">recherche</span></li>
+            <li><span data-en="Journeys and architecture">Parcours et architecture</span> <span data-en="structure">structure</span></li>
+            <li><span data-en="Usability tests">Tests d'usage</span> <span data-en="validation">validation</span></li>
+            <li><span data-en="Accessibility">Accessibilité</span> <span>RGAA, WCAG</span></li>
+          </ul>
+        </div>
+        <div><h3 data-en="Interface and code">Interface et code</h3>
+          <ul class="list">
+            <li><span data-en="Design system">Design système</span> <span data-en="components, tokens">composants, tokens</span></li>
+            <li><span data-en="Prototyping">Prototypage</span> <span>Figma</span></li>
+            <li><span>Front-end</span> <span>HTML, CSS, JavaScript</span></li>
+            <li><span data-en="Going live">Mise en ligne</span> <span>Vercel, GitHub</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="h-contact">
+    <div class="wrap contact">
+      <p class="label">Contact</p>
+      <h2 id="h-contact" data-en="A project, a question, a chat?">Un projet, une question, un échange ?</h2>
+      <a class="big" href="https://www.linkedin.com/in/elodie-perring/" target="_blank" rel="noopener">linkedin.com/in/elodie-perring<span class="sr-only" data-en=" (new tab)"> (nouvel onglet)</span></a>
+      <p class="lead" data-en="The simplest way to reach me is a message on LinkedIn.">Le plus simple pour me joindre : un message sur LinkedIn.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Elodie Perring</span>
+    <span data-en="Handmade in HTML and CSS. Built to be read with a keyboard and a screen reader.">Fait main, en HTML et CSS. Conçu pour être lu au clavier et avec un lecteur d'écran.</span>
+  </div>
+</footer>
+
+<script src="assets/site.js?v=20261202c"></script>
+<script src="assets/projects.js?v=20261202c"></script>
+<script>
+/* the home page: a screen is drawn line by line, then the real Pinday app (the one in the project) shows up in it, alive */
+(function(){
+  var svg = document.querySelector(".hero-draw"), scr = document.querySelector(".hd-screen");
+  if(!svg || !scr) return;
+  var made = false, reduce = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  var make = function(){
+    if(made) return; made = true;
+    try{ localStorage.setItem("cp:theme", "light"); }catch(e){}
+    var f = document.createElement("iframe"); f.src = "pinday-app/app.html#demo-drive"; f.title = "Pinday";
+    f.width = 390; f.height = 885; f.setAttribute("scrolling", "no"); f.style.cssText = "border:0;max-width:none;width:390px;height:885px;pointer-events:none;transform-origin:0 0;display:block";
+    scr.appendChild(f);
+    f.addEventListener("load", function(){ try{ var d = f.contentDocument, st = d.createElement("style"); st.textContent = "*{scrollbar-width:none!important}::-webkit-scrollbar{display:none!important}html,body{overflow:hidden!important}"; d.head.appendChild(st); }catch(e){} });
+    var fit = function(){ var k = scr.clientWidth / 390; if(k) f.style.transform = "scale(" + k + ")"; };
+    fit(); if(window.ResizeObserver) new ResizeObserver(fit).observe(scr); else addEventListener("resize", fit);
+  };
+  make();
+  if(reduce){ svg.classList.add("go", "still"); scr.classList.add("show"); return; }
+  svg.classList.add("go");
+  setTimeout(function(){ scr.classList.add("show"); }, 5600);
+})();
+</script>
+</body>
 </html>
